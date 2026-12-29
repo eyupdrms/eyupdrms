@@ -10,18 +10,18 @@ My goal is to bridge simulation and real-world hardware through practical engine
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| **AI-Controlled Ball and Beam** | PID, neural networks (MLP), fuzzy logic and experimental datasets | Academic project completed |
+| **[AI-Controlled Ball and Beam](https://github.com/eyupdrms/ai-ball-beam-control)** | PID, neural networks (MLP), fuzzy logic and experimental datasets | Published · Open source |
 | **Self-Balancing Robot** | ESP32, IMU-based feedback, PID control and motor control | Prototype development |
 | **PSO-Based PID Optimization** | MATLAB/Simulink, dynamic system modeling and particle swarm optimization | Academic project |
 
 ### Published work
 
-**Learning-Based Ball and Beam Controller (R27)**
+**[Learning-Based Ball and Beam Controller (R27)](https://github.com/eyupdrms/ai-ball-beam-control)**
 
 - [Kaggle dataset — experimental data](https://www.kaggle.com/datasets/eypdurmu/ogrenen-top-kiris-dengeleyici-r27)
 - [Kaggle notebook — PID, MLP and fuzzy logic](https://www.kaggle.com/code/eypdurmu/r27-top-kiris-pid-mlp-ve-bulanik-mantik)
 
-Project repositories and technical documentation will be added as they are prepared for public release.
+Additional project repositories and technical documentation will be added as they are prepared for public release.
 
 ## Engineering toolkit
 
