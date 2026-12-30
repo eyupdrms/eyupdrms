@@ -12,7 +12,7 @@ My goal is to bridge simulation and real-world hardware through practical engine
 | --- | --- | --- |
 | **[AI-Controlled Ball and Beam](https://github.com/eyupdrms/ai-ball-beam-control)** | PID, neural networks (MLP), fuzzy logic and experimental datasets | Published · Open source |
 | **Self-Balancing Robot** | ESP32, IMU-based feedback, PID control and motor control | Prototype development |
-| **PSO-Based PID Optimization** | MATLAB/Simulink, dynamic system modeling and particle swarm optimization | Academic project |
+| **[PSO-Based PID Optimization](https://github.com/eyupdrms/pso-pid-optimization)** | MATLAB/Simulink, dynamic system modeling and particle swarm optimization | Published · Open source |
 
 ### Published work
 
